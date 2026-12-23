@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+client_secret*.json
+token.json
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.sqlite3
+*.db
+.DS_Store
